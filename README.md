@@ -53,7 +53,7 @@ event itself inflated the click count and the session length, so the model was e
 answer from its own inputs. Recomputing the features over browsing activity only removed the leak and
 showed the real difficulty of the problem.
 
-The honest model reaches a ROC AUC of about 0.68 and a precision recall AUC of about 0.49, close to 1.8
+The honest model reaches a ROC AUC of about ~0.68 and a precision recall AUC of about 0.49, close to 1.8
 times a random baseline, and it recovers roughly two thirds of the converting sessions. Catching the
 leak, correcting it, and reporting the true number is the result I am most satisfied with, because a
 near perfect score on this kind of task almost always hides a mistake.
