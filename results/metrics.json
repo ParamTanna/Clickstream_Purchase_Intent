@@ -1,0 +1,114 @@
+{
+  "n_events_raw": 2756101,
+  "event_mix_raw": {
+    "view": 2664312,
+    "addtocart": 69332,
+    "transaction": 22457
+  },
+  "n_rejected": 0,
+  "n_events_clean": 2756101,
+  "n_visitors": 1407580,
+  "n_sessions": 1761675,
+  "n_engaged": 43924,
+  "conversion_rate": 0.27165103360349696,
+  "n_converted": 11932,
+  "buyer_rate_full": 0.008115571827947834,
+  "n_train": 32882,
+  "n_test": 11042,
+  "test_conversion_rate": 0.27639920304292703,
+  "baseline_pr_auc": 0.2764,
+  "leakage": {
+    "all_event_naive": {
+      "pr_auc": 0.9988,
+      "roc_auc": 0.9995
+    },
+    "browsing_only_honest": {
+      "pr_auc": 0.4756,
+      "roc_auc": 0.6679
+    },
+    "random_split_pr_auc": 0.4785,
+    "visitorwise_test_overlap": 0.0
+  },
+  "model_comparison": {
+    "LogReg": {
+      "pr_auc": 0.4714,
+      "roc_auc": 0.6613,
+      "f1": 0.4543
+    },
+    "RandomForest": {
+      "pr_auc": 0.3514,
+      "roc_auc": 0.5806,
+      "f1": 0.3966
+    },
+    "XGBoost": {
+      "pr_auc": 0.4685,
+      "roc_auc": 0.659,
+      "f1": 0.4475
+    }
+  },
+  "optuna": {
+    "best_cv_pr_auc": 0.4917,
+    "best_params": {
+      "n_estimators": 200,
+      "max_depth": 4,
+      "learning_rate": 0.022605879840724725,
+      "subsample": 0.7301321323053057,
+      "colsample_bytree": 0.7554709158757928,
+      "min_child_weight": 3,
+      "reg_lambda": 2.0651425578959257
+    },
+    "n_trials": 40
+  },
+  "final_model": {
+    "pr_auc": 0.4897,
+    "roc_auc": 0.6765,
+    "chosen_threshold": 0.4412,
+    "precision": 0.3741,
+    "recall": 0.6733,
+    "f1": 0.481,
+    "confusion_matrix": [
+      [
+        4552,
+        3438
+      ],
+      [
+        997,
+        2055
+      ]
+    ],
+    "lift_over_baseline": 1.77
+  },
+  "feature_importance": {
+    "clicks_per_min": 0.35670000314712524,
+    "duration_s": 0.1956000030040741,
+    "sec_per_click": 0.10930000245571136,
+    "views_per_item": 0.07050000131130219,
+    "n_distinct_items": 0.06800000369548798,
+    "n_clicks": 0.06689999997615814,
+    "n_views": 0.05299999937415123,
+    "n_addtocart": 0.045899998396635056,
+    "cart_per_view": 0.0340999998152256
+  },
+  "clustering": {
+    "silhouette_by_k": {
+      "2": 0.7798,
+      "3": 0.4661,
+      "4": 0.3995,
+      "5": 0.4004,
+      "6": 0.4181
+    },
+    "best_k": 2
+  },
+  "features": [
+    "n_views",
+    "n_addtocart",
+    "n_distinct_items",
+    "n_clicks",
+    "duration_s",
+    "cart_per_view",
+    "clicks_per_min",
+    "sec_per_click",
+    "views_per_item"
+  ],
+  "runtime_s": 379.0
+}
